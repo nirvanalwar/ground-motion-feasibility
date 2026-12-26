@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.nc
+.env
+*token*
+data/stack_rerun.csv

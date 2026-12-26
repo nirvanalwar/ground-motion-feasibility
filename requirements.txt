@@ -1,0 +1,5 @@
+numpy
+matplotlib
+# only needed to read downloaded satellite files
+h5py
+pyproj

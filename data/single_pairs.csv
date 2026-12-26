@@ -1,0 +1,8 @@
+direction,start,end,station,satellite_mm
+ascending,2020-07-09,2020-10-07,CRCN,-76.4
+ascending,2020-07-09,2020-10-07,LEMA,-78.1
+ascending,2020-07-09,2020-10-07,MIDA,-15.6
+descending,2020-07-15,2020-09-13,CRCN,15.5
+descending,2020-07-15,2020-09-13,LEMA,19.9
+descending,2020-07-15,2020-09-13,P056,24.8
+descending,2020-07-15,2020-09-13,MIDA,-11.7
